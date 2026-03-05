@@ -41,7 +41,15 @@ behavior_cols = [
     "a1_adapts_well_to_apartment_living",
     "d1_easy_to_train",
     "c1_amount_of_shedding",
-    "c6_size"
+    "c6_size",
+    "a4_tolerates_being_alone",
+    "a5_tolerates_cold_weather",
+    "a6_tolerates_hot_weather",
+    "b4_friendly_toward_strangers",
+    "c2_drooling_potential",
+    "d5_tendency_to_bark_or_howl",
+    "e3_exercise_needs",  
+    "b3_dog_friendly"
 ]
 
 
@@ -55,18 +63,35 @@ def get_user_preferences():
 
     energy = int(input("How active are you? "))
     kids = int(input("How important is kid-friendliness? "))
-    apartment = int(input("Do you live in an apartment? "))
+    house = int(input("Do you live in a house? "))
     trainability = int(input("How important is easy training? "))
     shedding = int(input("How much shedding can you tolerate? "))
     size = int(input("Preferred dog size? (1 small – 5 large): "))
+    alone = int(input("How often are you in your house? "))
+    cold = int(input("Do you live in a cold environment? "))
+    hot = int(input("Do you live in a warm/hot environment? "))
+    stranger = int(input("Do people come to your house a lot? "))
+    drooling = int(input("How are you with dog drooling? "))
+    bark = int(input("Can you tolerate dog barking/howling? "))
+    exercise = int(input("Are you able to exercise your dog? "))
+    friendly = int(input("How important is dogs friendly with other dogs? "))
+
 
     return {
         "e1_energy_level": energy,
         "b2_incredibly_kid_friendly_dogs": kids,
-        "a1_adapts_well_to_apartment_living": apartment,
+        "a1_adapts_well_to_apartment_living": house,
         "d1_easy_to_train": trainability,
         "c1_amount_of_shedding": shedding,
-        "c6_size": size
+        "c6_size": size,
+        "a4_tolerates_being_alone": alone,
+        "a5_tolerates_cold_weather": cold,
+        "a6_tolerates_hot_weather": hot,
+        "b4_friendly_toward_strangers": stranger,
+        "c2_drooling_potential": drooling,
+        "d5_tendency_to_bark_or_howl": bark,
+        "e3_exercise_needs": exercise,
+        "b3_dog_friendly": friendly
     }
 
 
